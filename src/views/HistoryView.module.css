@@ -1,0 +1,40 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.table { font-size: var(--text-sm); }
+
+.table th {
+  text-align: left;
+  padding: var(--space-3) var(--space-4);
+  font-weight: 600;
+  color: var(--color-text-muted);
+  border-bottom: 2px solid var(--color-border);
+  white-space: nowrap;
+  background: var(--color-bg);
+}
+
+.row {
+  cursor: pointer;
+  transition: background var(--transition);
+}
+.row:hover td { background: var(--color-primary-light); }
+
+.row td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+
+.name { font-weight: 600; }
+.date { color: var(--color-text-muted); white-space: nowrap; }
+.cost { font-family: var(--font-mono); font-weight: 500; white-space: nowrap; }

@@ -1,0 +1,7 @@
+export const MATERIALS_KEY = 'ink_materials'
+export const PRICE_HISTORY_KEY = 'ink_price_history'
+export const FORMULAS_KEY = 'ink_formulas'
+export const RESULTS_KEY = 'ink_results'
+export const FX_CACHE_KEY = 'ink_fx_cache'
+export const SETTINGS_KEY = 'ink_settings'
+export const SESSION_AUTH_KEY = 'ink_formula_authed'
